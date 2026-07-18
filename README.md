@@ -79,3 +79,9 @@ content-type: application/json;charset=UTF-8
 
 **Attachments to upload with this report:**
 1. ✅ Video: `Screencast from 2026-07-18 14-33-47.mp4` (already recorded)
+
+## 📹 Demo Video
+See `demo_unauthenticated_soa2_api.mp4` for a live demonstration of the exploit.
+
+## 🎬 Demo Script
+Run `./demo_script.sh` to reproduce the vulnerability step-by-step.
